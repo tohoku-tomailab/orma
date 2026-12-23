@@ -20,6 +20,7 @@ h1 svg{width:.86em;height:.86em;fill:currentColor;margin-right:.025em}
 p{margin:20px 0 32px;font-weight:500;letter-spacing:.035em}
 a{display:block;background:#174c3c;color:white;text-decoration:none;border-radius:30px;padding:13px;font-weight:650}
 a:focus-visible{outline:3px solid #dc862d;outline-offset:4px}
+small{display:block;margin-top:12px;font-size:14px;color:#485e54;text-wrap:balance}
 aside{border-top:1px solid #d7dbcf;margin-top:32px;padding-top:24px;text-align:left;font-size:14px;color:#485e54}
 strong{display:block;font-size:16px;color:#173f35;margin-bottom:6px}
 aside svg{vertical-align:-3px;color:#205441}
@@ -38,14 +39,15 @@ aside svg{vertical-align:-3px;color:#205441}
 <use href="#foot1" transform="translate(211.3,387.0) rotate(346.8) scale(1.55) translate(-329.8,-338.5)"/>
 </svg><span>rma</span></h1>
 <p>だれかのあしあとが、今日のよりみちに。</p>
-<a id="app" href="https://script.google.com/a/macros/dc.tohoku.ac.jp/s/AKfycbwXCKNwgXEUzJL0wnFSvnz6rXQQcRqKE6thZQAhcNZRz7_QoSMvH4VKikwwT-xm7xaj/exec">Ormaを開く</a>
+<a id="app" aria-describedby="login" href="https://script.google.com/a/macros/dc.tohoku.ac.jp/s/AKfycbwXCKNwgXEUzJL0wnFSvnz6rXQQcRqKE6thZQAhcNZRz7_QoSMvH4VKikwwT-xm7xaj/exec">Ormaを開く</a>
+<small id="login">ご利用には大学アカウントでのログインが必要です。</small>
 <aside id="install">
 <strong>iPhoneのホーム画面にOrmaを。</strong>
-このページをSafariで開き、<svg width="17" height="18" viewBox="0 0 20 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M6 8H2v12h16V8h-4M10 14V1m-4 4 4-4 4 4"/></svg> 共有から「ホーム画面に追加」を選びます。「ウェブアプリとして開く」が表示されたらオンにして、追加してください。
+このページの<svg width="17" height="18" viewBox="0 0 20 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M6 8H2v12h16V8h-4M10 14V1m-4 4 4-4 4 4"/></svg>「共有」から「ホーム画面に追加」を選びます。「ウェブアプリとして開く」が表示されたらオンにして、追加してください。
 </aside>
 </main>
 <script>
-// Keep the installation page visible in Safari. Only launch the fixed app URL.
+// Keep the installation page visible in the browser. Only launch the fixed app URL.
 if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) {
   document.getElementById('install').hidden = true;
   location.replace(document.getElementById('app').href);
