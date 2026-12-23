@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f5ef">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-title" content="Orma">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Orma</title>
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./orma-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ef;color:#173f35;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;display:grid;place-items:center;min-height:100vh;min-height:100svh}
+main{width:min(100%,420px);padding:max(32px,env(safe-area-inset-top)) 24px max(32px,env(safe-area-inset-bottom));text-align:center}
+h1{display:flex;align-items:center;justify-content:center;margin:0;font:600 58px/1 ui-rounded,"Arial Rounded MT Bold",sans-serif;letter-spacing:-.045em}
+img{border-radius:50%;width:64px;height:64px;margin-right:2px}
+p{margin:20px 0 32px;font-weight:500;letter-spacing:.035em}
+a{display:block;background:#174c3c;color:white;text-decoration:none;border-radius:30px;padding:13px;font-weight:650}
+a:focus-visible{outline:3px solid #dc862d;outline-offset:4px}
+aside{border-top:1px solid #d7dbcf;margin-top:32px;padding-top:24px;text-align:left;font-size:14px;color:#485e54}
+strong{display:block;font-size:16px;color:#173f35;margin-bottom:6px}
+svg{vertical-align:-3px;color:#205441}
+</style>
+</head>
+<body>
+<main>
+<h1 aria-label="Orma"><img src="./apple-touch-icon.png" alt="">rma</h1>
+<p>だれかの昨日が、今日の寄り道に。</p>
+<a id="app" href="https://script.google.com/a/macros/dc.tohoku.ac.jp/s/AKfycbwXCKNwgXEUzJL0wnFSvnz6rXQQcRqKE6thZQAhcNZRz7_QoSMvH4VKikwwT-xm7xaj/exec">Ormaを開く</a>
+<aside id="install">
+<strong>iPhoneのホーム画面に足跡を。</strong>
+このページをSafariで開き、<svg width="17" height="18" viewBox="0 0 20 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M6 8H2v12h16V8h-4M10 14V1m-4 4 4-4 4 4"/></svg> 共有から「ホーム画面に追加」を選びます。「ウェブアプリとして開く」が表示されたらオンにして、追加してください。
+</aside>
+</main>
+<script>
+// Keep the installation page visible in Safari. Only launch the fixed app URL.
+if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) {
+  document.getElementById('install').hidden = true;
+  location.replace(document.getElementById('app').href);
+}
+</script>
+</body>
+</html>
